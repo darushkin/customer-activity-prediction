@@ -1,5 +1,7 @@
 # Прогноз снижения покупательской активности клиентов интернет-магазина
 
+*[Открыть ноутбук в nbviewer](https://nbviewer.org/github/darushkin/customer-activity-prediction/blob/main/notebooks/customer_activity_prediction.ipynb)*
+
 ## Описание проекта
 **Бизнес-задача** 
 
